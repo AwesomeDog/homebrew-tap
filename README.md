@@ -11,6 +11,7 @@ this repository automatically and grants trust to the single item you named (no 
 ```bash
 brew install --cask AwesomeDog/tap/maxlaunchpad
 brew install AwesomeDog/tap/soma
+brew install AwesomeDog/tap/dbjack
 ```
 
 ## Available Casks
@@ -24,6 +25,14 @@ brew install --cask AwesomeDog/tap/maxlaunchpad
 ```
 
 ## Available Formulae
+
+### [dbjack](https://awesomedog.github.io/dbjack/)
+
+Self-hosted web database console and SQL GUI for 8 database engines
+
+```bash
+brew install AwesomeDog/tap/dbjack
+```
 
 ### [soma](https://github.com/AwesomeDog/soma)
 
@@ -57,6 +66,7 @@ brew upgrade --cask AwesomeDog/tap/maxlaunchpad
 brew upgrade AwesomeDog/tap/soma
 brew upgrade AwesomeDog/tap/infrss
 brew upgrade AwesomeDog/tap/infrss-server
+brew upgrade AwesomeDog/tap/dbjack
 ```
 
 ## Uninstalling
