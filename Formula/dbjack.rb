@@ -5,23 +5,23 @@ class Dbjack < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.1/dbjack-darwin-arm64"
-      sha256 "d59233ce44aaa98623a6f206d79af3337e33f88907e4d019d8e3aa2b1c45e381"
+      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.4/dbjack-darwin-arm64"
+      sha256 "19e16a944cf010ee3effc23c82379915e93a23c6b596d5b9599e1f9fc8de6037"
     end
     on_intel do
-      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.1/dbjack-darwin-amd64"
-      sha256 "cb530690a323b2ef9537d190c48b4ba829427e01ba9883987163f5904f0aef1b"
+      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.4/dbjack-darwin-amd64"
+      sha256 "0e79996a49871e5382cf713ba2c048666b7b48728b5ab22e6b24bd6dac0b7403"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.1/dbjack-linux-arm64"
-      sha256 "2a8fab74bd05184d893fa41c134d4272e5e2f7f0a50f4ee1eb37a0758a879705"
+      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.4/dbjack-linux-arm64"
+      sha256 "c6fb20e639d1218ca221fa9c874eaf31188eef445d3665a264e1ecf65b5bf97b"
     end
     on_intel do
-      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.1/dbjack-linux-amd64"
-      sha256 "f3c86ba68ebe54a1227ed9a00cb8f80944254f1c128ca3a9da2134beffc12bc0"
+      url "https://github.com/AwesomeDog/dbjack/releases/download/v0.1.4/dbjack-linux-amd64"
+      sha256 "f973c398a3fe36594dcbb267a548bbd409e146389ecfb37d94940ca6edbde247"
     end
   end
 
