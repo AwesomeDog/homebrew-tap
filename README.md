@@ -12,6 +12,7 @@ this repository automatically and grants trust to the single item you named (no 
 brew install --cask AwesomeDog/tap/maxlaunchpad
 brew install AwesomeDog/tap/soma
 brew install AwesomeDog/tap/dbjack
+brew install AwesomeDog/tap/rapidocr
 ```
 
 ## Available Casks
@@ -58,6 +59,18 @@ Server for Infinite RSS Reader
 brew install AwesomeDog/tap/infrss-server
 ```
 
+### [rapidocr](https://github.com/AwesomeDog/RapidOCR-CLI)
+
+Standalone OCR command-line tool and HTTP server with bundled ONNX models
+
+```bash
+brew install AwesomeDog/tap/rapidocr
+```
+
+After installing, `rapidocr` is on your PATH with the OCR models bundled, so you can run it
+right away: `rapidocr -img photo.png` for a single image, or `rapidocr serve` for the local
+OCR API and web UI. Available for Apple Silicon macOS and Linux (x86_64 and arm64).
+
 ## Updating
 
 ```bash
@@ -67,6 +80,7 @@ brew upgrade AwesomeDog/tap/soma
 brew upgrade AwesomeDog/tap/infrss
 brew upgrade AwesomeDog/tap/infrss-server
 brew upgrade AwesomeDog/tap/dbjack
+brew upgrade AwesomeDog/tap/rapidocr
 ```
 
 ## Uninstalling
