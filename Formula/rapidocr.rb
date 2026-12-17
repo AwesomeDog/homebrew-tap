@@ -22,12 +22,12 @@ class Rapidocr < Formula
   end
 
   def install
-    # The archive has a single rapidocr-<os>-<arch>/ top-level directory.
+    # Homebrew stages into the archive's single rapidocr-<os>-<arch>/
+    # directory, so the current directory holds rapidocr and _internal.
     # PyInstaller one-folder bundle: the executable needs its _internal/
     # directory (config, ONNX models, web UI) next to it, so keep the whole
     # unpacked tree in libexec and expose only the executable in bin.
-    bundle = Dir["rapidocr-*"].fetch(0)
-    libexec.install Pathname(bundle).children
+    libexec.install Dir["*"]
     # GitHub's artifact upload/download drops the executable bit in releases.
     chmod "+x", libexec/"rapidocr"
     bin.install_symlink libexec/"rapidocr"
