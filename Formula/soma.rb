@@ -5,15 +5,15 @@ class Soma < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AwesomeDog/soma/releases/download/v0.10.9/soma-mac-arm64"
-      sha256 "6fb0241890e6018b2c443803f64fc4e68034e8f2c8df82a521e2ad405eee8ff7"
+      url "https://github.com/AwesomeDog/soma/releases/download/v1.0.0/soma-mac-arm64"
+      sha256 "ce5b1d83f5b1e16f570742efbd0dad75b8fb086b2f8a21364b44fea337cd9823"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/AwesomeDog/soma/releases/download/v0.10.9/soma-linux-x64"
-      sha256 "1fe9b35c5fd58c56204fbc761647895b7be9eee8c6339d5f3a3f046cf407c62f"
+      url "https://github.com/AwesomeDog/soma/releases/download/v1.0.0/soma-linux-x64"
+      sha256 "8cd278fd40ed906124a16cfe6278ffbd490e4a176bee2c300c2f4c62756f6aa9"
     end
   end
 
