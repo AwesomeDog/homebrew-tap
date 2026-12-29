@@ -1,6 +1,6 @@
 cask "maxlaunchpad" do
-  version "1.1.4"
-  sha256 "e1394fe631eec7e06be852e01970735093b875a6172f0b417a0374be7d3331b4"
+  version "1.1.6"
+  sha256 "d055e670ca47bb648f2b042c80e71c039ea5227f1442136e6ef9dffc1267aff2"
 
   url "https://github.com/AwesomeDog/maxlaunchpad/releases/download/v#{version}/MaxLaunchpad.dmg"
   name "MaxLaunchpad"
