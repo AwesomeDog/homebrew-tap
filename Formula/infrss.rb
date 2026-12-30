@@ -5,15 +5,15 @@ class Infrss < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.0/infrss-macos-arm64"
-      sha256 "401412406d2f5093b53f194493bd206dd61f30aceef95ea87ade771ae7b47cee"
+      url "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.1/infrss-macos-arm64"
+      sha256 "9096f820b17ed46b161232c3308c43b8429eb7951cf7eeca03bcf4840ef22b3a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.0/infrss-linux-amd64"
-      sha256 "904eeefdd1d4a546588d76b3984d0208ebf10291adff6289a7d3216992b082f5"
+      url "https://github.com/AwesomeDog/infinite-rss-reader/releases/download/v2.2.1/infrss-linux-amd64"
+      sha256 "2878f64588d1fd602df767139e193b55081fc5c2d16d8312cfe1d99ac3014015"
     end
   end
 
